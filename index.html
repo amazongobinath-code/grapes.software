@@ -3,6 +3,35 @@
 
 <head>
     <meta charset="utf-8">
+    <style>
+        html[data-awaiting-loader]::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 2147483647;
+            background: var(--bg, #121212);
+        }
+    </style>
+    <script>
+        // Cover the static homepage until the animated loader mounts.
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const root = document.documentElement;
+            const loaderObserver = new MutationObserver(() => {
+                if (document.querySelector('.Preloader-module__M6H_RG__overlay')) {
+                    revealLoader();
+                }
+            });
+            function revealLoader() {
+                loaderObserver.disconnect();
+                clearTimeout(fallback);
+                root.removeAttribute('data-awaiting-loader');
+            }
+            // Keep the page accessible if the application scripts fail to load.
+            const fallback = setTimeout(revealLoader, 8000);
+            loaderObserver.observe(root, { childList: true, subtree: true });
+            root.setAttribute('data-awaiting-loader', '');
+        }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <link rel="preload" href="/_next/static/media/Manier_Italic-s.p.0q50xu3c2d0qv.woff2" as="font" crossorigin=""
         type="font/woff2">
