@@ -1,0 +1,19 @@
+{
+  "name": "engineers-corner",
+  "version": "1.0.0",
+  "description": "Engineers Corner - Full Stack & Mobile App Development, Automation, Web Apps & Digital Marketing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "full-stack",
+    "mobile-apps",
+    "automation",
+    "web-development",
+    "digital-marketing"
+  ],
+  "author": "Engineers Corner",
+  "license": "ISC"
+}
