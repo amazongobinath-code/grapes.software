@@ -1,7 +1,7 @@
 {
-  "name": "engineers-corner",
+  "name": "grapes-software",
   "version": "1.0.0",
-  "description": "Engineers Corner - Full Stack & Mobile App Development, Automation, Web Apps & Digital Marketing",
+  "description": "Grapes Software - Full Stack & Mobile App Development, Automation, Web Apps & Digital Marketing",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -14,6 +14,6 @@
     "web-development",
     "digital-marketing"
   ],
-  "author": "Engineers Corner",
+  "author": "Grapes Software",
   "license": "ISC"
 }
