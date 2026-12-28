@@ -60,6 +60,27 @@
         html[data-theme=light] img[src="/images/Midnight%20gold%20grape%20icon.png?v=2"] {
             filter: none !important;
         }
+
+        /* Fit the fixed-width project layout on narrow tablets. */
+        @media (min-width: 769px) and (max-width: 889px) {
+            #pos-billing {
+                width: 85.75rem;
+                transform-origin: top left;
+                transform: translateX(16px) scale(tan(atan2(100vw - 32px, 85.75rem)));
+            }
+        }
+
+        /* Keep the laptop and phone visible within the mobile project grid. */
+        @media (max-width: 768px) {
+            #pos-billing [data-work-media] {
+                width: 100% !important;
+                height: auto !important;
+                aspect-ratio: 436 / 303;
+            }
+            #pos-billing [data-kind="main"] {
+                aspect-ratio: 16 / 9;
+            }
+        }
     </style>
     <script>
         // Cover the static homepage until the animated loader mounts.
@@ -660,56 +681,50 @@
         </section>
         <section class="Works-module__1r4-Aa__works" id="works">
             <div class="Works-module__1r4-Aa__grid">
-                <div><span class="Works-module__1r4-Aa__tag" style="left:0.125rem;top:10.3125rem">Full-Stack &
-                        Cloud</span>
-                    <p class="Works-module__1r4-Aa__title" style="left:0.125rem;top:13.375rem">Acronis Cloud
-                        Architecture</p><a class="Works-module__1r4-Aa__link Works-module__1r4-Aa__linkView"
-                        style="right:0;top:15.1875rem" href="/work/acronis">View project</a><a
-                        class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                <div id="pos-billing">
+                    <span class="Works-module__1r4-Aa__tag" style="left:0.125rem;top:10.3125rem">Retail Software</span>
+                    <p class="Works-module__1r4-Aa__title" style="left:0.125rem;top:13.375rem">POS Billing App</p>
+                    <a class="Works-module__1r4-Aa__link Works-module__1r4-Aa__linkView"
+                        style="right:0;top:15.1875rem" href="/work/pos-billing.html">View project</a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="main" style="left:0rem;top:20.8125rem;width:56.25rem;height:32.9375rem"
-                        href="/work/acronis" aria-label="Acronis Cloud Architecture — view case study">
-                        <div class="Works-module__1r4-Aa__inner"><img alt="" loading="eager" decoding="async"
-                                data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 100vw, 60vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Facronis-main.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/pos-billing.html#overview">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#b98c70">
+                            <img src="/assets/works/pos-billing/overview.jpg" alt="Grapes Software POS Billing launch screen on a laptop"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="side" style="left:58.5rem;top:20.8125rem;width:27.25rem;height:32.9375rem"
-                        href="/work/acronis" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#01218f"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Facronis-side.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/pos-billing.html#mobile">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#0c0c0c">
+                            <img src="/assets/works/pos-billing/mobile.jpg" alt="Mobile POS dashboard with sales, revenue and tax totals"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:0rem;top:55.8125rem;width:27.25rem;height:18.9375rem"
-                        href="/work/acronis" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#000a3d"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Facronis-g1.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/pos-billing.html#checkout">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#080808">
+                            <img src="/assets/works/pos-billing/checkout.jpg" alt="Billing and checkout dashboard with daily sales and payments"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:29.25rem;top:55.8125rem;width:27.25rem;height:18.9375rem"
-                        href="/work/acronis" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#001353"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Facronis-g2.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/pos-billing.html#inventory">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#e9e7e5">
+                            <img src="/assets/works/pos-billing/inventory.jpg" alt="Stock levels and recent inventory movements"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:58.5rem;top:55.8125rem;width:27.25rem;height:18.9375rem"
-                        href="/work/acronis" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#828282"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Facronis-g3.avif&amp;w=3840&amp;q=75"></div>
+                        href="/work/pos-billing.html#backup">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#6055ff">
+                            <img src="/assets/works/pos-billing/backup.jpg" alt="Backup and restore settings with hourly cloud backups"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
                     </a>
                 </div>
                 <div>
