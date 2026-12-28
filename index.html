@@ -61,23 +61,31 @@
             filter: none !important;
         }
 
+        /* Centre the subject list in the narrow phone tile. */
+        #school-management [data-kind="side"] img {
+            object-position: 22% center;
+        }
+
         /* Fit the fixed-width project layout on narrow tablets. */
         @media (min-width: 769px) and (max-width: 889px) {
-            #pos-billing {
+            #pos-billing, #school-management {
                 width: 85.75rem;
-                transform-origin: top left;
-                transform: translateX(16px) scale(tan(atan2(100vw - 32px, 85.75rem)));
+                transform-origin: top center;
+                transform: scale(tan(atan2(100vw - 32px, 85.75rem)));
+            }
+            #school-management {
+                /* The project starts at its divider in the absolute grid. */
+                transform-origin: center 132.1875rem;
             }
         }
 
-        /* Keep the laptop and phone visible within the mobile project grid. */
         @media (max-width: 768px) {
-            #pos-billing [data-work-media] {
+            :is(#pos-billing, #school-management) [data-work-media] {
                 width: 100% !important;
                 height: auto !important;
                 aspect-ratio: 436 / 303;
             }
-            #pos-billing [data-kind="main"] {
+            :is(#pos-billing, #school-management) [data-kind="main"] {
                 aspect-ratio: 16 / 9;
             }
         }
@@ -753,57 +761,51 @@
                                 src="/_next/image?url=%2Fassets%2Fworks%2Fpolygon-side.avif&amp;w=3840&amp;q=75"></div>
                     </a>
                 </div>
-                <div>
-                    <div class="Works-module__1r4-Aa__divider" style="left:0;top:132.1875rem;width:85.75rem"></div><span
-                        class="Works-module__1r4-Aa__tag" style="left:0.125rem;top:136.25rem">Finance</span>
-                    <p class="Works-module__1r4-Aa__title" style="left:0.125rem;top:139.3125rem">DB Digital Wallet &
-                        Payments</p><a class="Works-module__1r4-Aa__link Works-module__1r4-Aa__linkView"
-                        style="right:0;top:141.125rem" href="/work/deutsche-bank">View project</a><a
-                        class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                <div id="school-management">
+                    <div id="school-management-start" class="Works-module__1r4-Aa__divider" style="left:0;top:132.1875rem;width:85.75rem"></div>
+                    <span class="Works-module__1r4-Aa__tag" style="left:0.125rem;top:136.25rem">Education Software</span>
+                    <p class="Works-module__1r4-Aa__title" style="left:0.125rem;top:139.3125rem">School Management System</p>
+                    <a class="Works-module__1r4-Aa__link Works-module__1r4-Aa__linkView"
+                        style="right:0;top:141.125rem" href="/work/school-management.html">View project</a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="main" style="left:0rem;top:146.75rem;width:56.25rem;height:32.9375rem"
-                        href="/work/deutsche-bank" aria-label="DB Digital Wallet & Payments — view case study">
-                        <div class="Works-module__1r4-Aa__inner"><img alt="" loading="eager" decoding="async"
-                                data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 100vw, 60vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Fdb-main.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/school-management.html#attendance">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#122050">
+                            <img src="/assets/works/school-management/attendance.jpg" alt="Attendance report on a laptop with daily totals and individual student records"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="side" style="left:58.5rem;top:146.75rem;width:27.25rem;height:32.9375rem"
-                        href="/work/deutsche-bank" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#828282"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Fdb-side.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/school-management.html#subjects">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#1b1b20">
+                            <img src="/assets/works/school-management/subjects.jpg" alt="Mobile subject list with class assignments and subject codes"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:0rem;top:181.75rem;width:27.25rem;height:18.9375rem"
-                        href="/work/deutsche-bank" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#828282"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Fdb-g1.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/school-management.html#analytics">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#555452">
+                            <img src="/assets/works/school-management/analytics.jpg" alt="School dashboard with student and staff totals, fee collections and attendance charts"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:29.25rem;top:181.75rem;width:27.25rem;height:18.9375rem"
-                        href="/work/deutsche-bank" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#2bbfff"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Fdb-g2.avif&amp;w=3840&amp;q=75"></div>
-                    </a><a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
+                        href="/work/school-management.html#students">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#151419">
+                            <img src="/assets/works/school-management/students.jpg" alt="Student admissions and enrolment status on two phones"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+                    <a class="Works-module__1r4-Aa__media Works-module__1r4-Aa__inView" data-work-media="true"
                         data-kind="g" style="left:58.5rem;top:181.75rem;width:27.25rem;height:18.9375rem"
-                        href="/work/deutsche-bank" aria-hidden="true" tabindex="-1">
-                        <div class="Works-module__1r4-Aa__inner" style="background:#9a8ff7"><img alt="" loading="eager"
-                                decoding="async" data-nimg="fill"
-                                style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                                sizes="(max-width: 768px) 50vw, 30vw"
-                                srcset="/_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=1920&amp;q=75 1920w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=2048&amp;q=75 2048w, /_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=3840&amp;q=75 3840w"
-                                src="/_next/image?url=%2Fassets%2Fworks%2Fdb-g3.avif&amp;w=3840&amp;q=75"></div>
+                        href="/work/school-management.html#fees">
+                        <div class="Works-module__1r4-Aa__inner" style="background:#b68c69">
+                            <img src="/assets/works/school-management/fees.jpg" alt="Fee categories and their active status on a tablet"
+                                width="1903" height="1071" loading="lazy" decoding="async">
+                        </div>
                     </a>
                 </div>
                 <div>
